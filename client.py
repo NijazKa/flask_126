@@ -8,7 +8,7 @@ import requests
 # print(response.json())
 
 response = requests.get(
-    "http://127.0.0.1:5000/markets/1",
+    "http://127.0.0.1:5000/markets/2",
     )
 print(response.status_code)
 print(response.json())
@@ -19,5 +19,3 @@ print(response.json())
 #     json={"title": "new title 2", "description": "my first big beautiful title", "owner": "nijaz"},
 # )
 
-print(response.json())
-print(response.status_code)
